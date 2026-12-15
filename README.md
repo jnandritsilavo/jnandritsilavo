@@ -1,4 +1,4 @@
-# Hi, I'm Jean
+# I'm Jean Narivelo
 
 **Business application designer** | ERP, Business Intelligence & AI
 
