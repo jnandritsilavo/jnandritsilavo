@@ -15,7 +15,12 @@ I design and build management applications that replace manual, time-consuming p
 
 ## Tech
 
-SQL / T-SQL · PHP · Python · JavaScript · VBA · HTML / CSS
+- **Web:** HTML5, CSS, JavaScript, TypeScript, React, Node.js, PHP, Laravel, Python
+- **Mobile:** Flutter, Kotlin, Android, PWA
+- **Desktop:** Electron, .NET, Qt
+- **Data:** SQL / T-SQL, PostgreSQL, MySQL, SQLite, Redis, VBA
+- **Infrastructure:** Linux, Docker, Nginx, Git, CI/CD
+- **AI and e-learning:** Moodle, Python
 
 ## Featured projects
 
