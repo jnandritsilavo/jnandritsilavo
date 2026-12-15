@@ -14,11 +14,10 @@ I design and build management applications that replace manual, time-consuming p
 - Digital transformation and project management (Scrum, Kanban, Lean Six Sigma)
 
 ## Tech
-
 - **Web:** HTML5, CSS, JavaScript, TypeScript, React, Node.js, PHP, Laravel, Python
-- **Mobile:** Flutter, Kotlin, Android, PWA
+- **Mobile:** Flutter, Android, PWA
 - **Desktop:** Electron, .NET, Qt
-- **Data:** SQL / T-SQL, PostgreSQL, MySQL, SQLite, Redis, VBA
+- **Data:** SQL / T-SQL, SQL Server, PostgreSQL, MySQL, SQLite, Redis, VBA
 - **Infrastructure:** Linux, Docker, Nginx, Git, CI/CD
 - **AI and e-learning:** Moodle, Python
 
