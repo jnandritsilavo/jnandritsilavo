@@ -1,8 +1,8 @@
-# Hi, I'm Jean 👋
+# Hi, I'm Jean
 
 **Business application designer** | ERP, Business Intelligence & AI
 
-📍 Antananarivo, Madagascar - open to remote work worldwide
+Antananarivo, Madagascar - open to remote work worldwide
 
 I design and build management applications that replace manual, time-consuming processes with reliable, data-driven tools.
 
