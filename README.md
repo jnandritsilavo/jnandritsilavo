@@ -31,6 +31,8 @@ I design and build management applications that replace manual, time-consuming p
 - [renommeur-fichiers](https://github.com/jnandritsilavo/renommeur-fichiers): batch file renamer for Windows, with live preview and undo.
 - [yt_playlist](https://github.com/jnandritsilavo/yt_playlist): desktop app and command-line tool to download YouTube playlists in HD.
 - [wordtopdf](https://github.com/jnandritsilavo/wordtopdf): batch-convert Word documents to PDF, with a progress bar and an English and French interface.
+- [tool-chromatic](https://github.com/jnandritsilavo/tool-chromatic): color palette generator with export to CSS, SCSS, Tailwind and JSON ([live demo](https://chromatic-8y9.pages.dev/)).
+- [tool-toolkit-omms](https://github.com/jnandritsilavo/tool-toolkit-omms): interactive toolkit for the World Scout 2024 brand identity, with a WCAG contrast checker.
 
 ### Business applications
 
