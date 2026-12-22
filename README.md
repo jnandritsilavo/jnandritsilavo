@@ -27,7 +27,9 @@ I design and build management applications that replace manual, time-consuming p
 
 - [dossier-leger](https://github.com/jnandritsilavo/dossier-leger): shrink, crop and merge photos and scans into one PDF for online applications, right in the browser, with nothing uploaded.
 - [pdf-toolbox](https://github.com/jnandritsilavo/pdf-toolbox): free, private PDF tools that run in the browser: merge, split, organize, compress, convert, number and watermark PDF files without uploading them.
+- [namana](https://github.com/jnandritsilavo/namana): personal chat assistant in the browser that keeps your tasks, reminders, worries and journal on your device, offline, with optional encryption.
 - [ariary-lettres](https://github.com/jnandritsilavo/ariary-lettres): write Malagasy ariary amounts in words, in French and Malagasy (offline web page, Excel functions, JavaScript library).
+- [gasy-data](https://github.com/jnandritsilavo/gasy-data): Malagasy data for developers in JavaScript and Python: phone numbers and operators, regions and districts, ariary amounts, fake test data and CSV anonymization.
 - [simulateur-credit-ariary](https://github.com/jnandritsilavo/simulateur-credit-ariary): loan simulator in ariary with repayment schedule, fees, insurance and annual percentage rate.
 - [renommeur-fichiers](https://github.com/jnandritsilavo/renommeur-fichiers): batch file renamer for Windows, with live preview and undo.
 - [yt_playlist](https://github.com/jnandritsilavo/yt_playlist): desktop app and command-line tool to download YouTube playlists in HD.
@@ -45,7 +47,7 @@ I design and build management applications that replace manual, time-consuming p
 - [openinvoice](https://github.com/jnandritsilavo/openinvoice): issued and received invoices, payments and reminders in ariary, offline in the browser, with amounts in words in French and Malagasy.
 - [paie-ariary](https://github.com/jnandritsilavo/paie-ariary): payroll for Madagascar (CNaPS, OSTIE, IRSA, net salary, employer cost), with payslips and monthly statements, offline.
 - [sauvegarde-bd](https://github.com/jnandritsilavo/sauvegarde-bd): scheduled MySQL, MariaDB, PostgreSQL and SQL Server backups on Windows, with verified backups and retention.
-- [scrapeflow](https://github.com/jnandritsilavo/scrapeflow): polite, configurable web scraping with HTML and Markdown reports, CSV, JSON and SQL exports and a built-in scheduler.
+- [scrapeflow](https://github.com/jnandritsilavo/scrapeflow): polite, configurable web scraping with HTML and Markdown reports, CSV, JSON and SQL exports, a built-in scheduler and a web app to manage jobs from the browser.
 - [room](https://github.com/jnandritsilavo/room): university room booking web application built with Flask.
 - [todo](https://github.com/jnandritsilavo/todo): task management web application built with PHP, jQuery and Bootstrap.
 
